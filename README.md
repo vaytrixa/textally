@@ -1,10 +1,12 @@
 # TexTally · GLB texture memory calculator and resizer
 
-**[Studio pricing and walkthrough](https://textally-studio.akash-purush-8616.chatgpt.site/) · [Example PDF report](https://vaytrixa.github.io/textally/texture-budget.pdf) · [Open TexTally](https://vaytrixa.github.io/textally/) · [Download the offline app](https://github.com/vaytrixa/textally/releases/latest/download/TexTally.html) · [Studio batch edition](#studio-batch-edition)**
+**[Studio pricing and walkthrough](https://textally.vaytrixa.in/) · [Example PDF report](https://textally.vaytrixa.in/sample.pdf) · [Open TexTally](https://textally.vaytrixa.in/free) · [Download the offline app](https://github.com/vaytrixa/textally/releases/latest/download/TexTally.html) · [Studio batch edition](#studio-batch-edition)**
 
 A 0.19 MiB GLB can contain 28 MiB of textures in memory. Try the included knot model to see why. Set a 1024 px limit and its estimated texture footprint falls to 12 MiB. You can export both versions and compare them in your own scene.
 
 [![TexTally with its original ribbed knot demo](preview.png)](https://vaytrixa.github.io/textally/)
+
+[See the 30-file batch test and CSV](https://textally.vaytrixa.in/batch-glb-textures) · [Watch the 20-second introduction](https://github.com/vaytrixa/textally/releases/download/v1.2.0/TexTally-VAYTRIXA.mp4)
 
 ### Check an asset before shipping it
 
@@ -20,7 +22,7 @@ The free edition processes one model at a time. Open the downloaded HTML in curr
 
 [Download the 18-second Studio walkthrough (WebM)](https://github.com/vaytrixa/textally/releases/download/v1.0.0/TexTally-Studio-demo.webm) to see two models go from a combined estimate of 42 MiB to 18 MiB and export together.
 
-[Request a Studio quote online](https://textally-studio.akash-purush-8616.chatgpt.site/#order) or email **vaytrixa@gmail.com** with the subject **TexTally Studio** and your studio name. We'll confirm availability and billing details before purchase. Please keep client assets and payment details out of email and public issues.
+[Request a Studio quote online](https://textally.vaytrixa.in/#order) or email **vaytrixa@gmail.com** with the subject **TexTally Studio** and your studio name. We'll confirm availability and billing details before purchase. Please keep client assets and payment details out of email and public issues.
 
 ### What the numbers mean
 
@@ -37,6 +39,7 @@ The browser re-encodes selected resized maps. Review fine text, color profiles, 
 ### Release checks
 
 Chrome desktop tests cover local file processing, sample and malformed inputs, selective resizing, CSV export and narrow layouts. Sample exports passed the Khronos glTF Validator with unchanged non-image buffer views. The sample was generated with Three.js. See [Three.js license](THREE-LICENSE.txt).
+
 
 
 
