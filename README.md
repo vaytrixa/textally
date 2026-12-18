@@ -9,7 +9,7 @@ A 0.19 MiB GLB can contain 28 MiB of textures in memory. Try the included knot m
 ### Check an asset before shipping it
 
 1. Drop in a GLB from Blender, a product configurator or an architectural walkthrough. Files stay in your browser.
-2. Pick a maximum texture edge. Uncheck any maps that need their original resolution.
+2. Pick a maximum texture edge. Use **Inspect** to compare the original and resized image with a movable divider, then zoom in on fine detail. Uncheck any maps that need their original resolution.
 3. Print a PDF report, save the CSV for review or export a separate GLB. Inspect the result in your target renderer before replacing anything.
 
 The free edition processes one model at a time. Open the downloaded HTML in current desktop Chrome or Edge to work offline. No account, installation or cloud upload is needed.
@@ -37,5 +37,6 @@ The browser re-encodes selected resized maps. Review fine text, color profiles, 
 ### Release checks
 
 Chrome desktop tests cover local file processing, sample and malformed inputs, selective resizing, CSV export and narrow layouts. Sample exports passed the Khronos glTF Validator with unchanged non-image buffer views. The sample was generated with Three.js. See [Three.js license](THREE-LICENSE.txt).
+
 
 
