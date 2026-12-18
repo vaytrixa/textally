@@ -1,6 +1,6 @@
 # TexTally · GLB texture memory calculator and resizer
 
-**[Studio pricing and walkthrough](https://textally.vaytrixa.in/) · [Example PDF report](https://textally.vaytrixa.in/sample.pdf) · [Open TexTally](https://textally.vaytrixa.in/free) · [Download the offline app](https://github.com/vaytrixa/textally/releases/latest/download/TexTally.html) · [Studio batch edition](#studio-batch-edition)**
+**[Studio 1.3 pricing and workflow](https://vaytrixa.github.io/textally/studio/) · [Example PDF report](https://textally.vaytrixa.in/sample.pdf) · [Open TexTally](https://vaytrixa.github.io/textally/) · [Download the offline app](https://github.com/vaytrixa/textally/releases/latest/download/TexTally.html) · [Studio batch edition](#studio-batch-edition)**
 
 A 0.19 MiB GLB can contain 28 MiB of textures in memory. Try the included knot model to see why. Set a 1024 px limit and its estimated texture footprint falls to 12 MiB. You can export both versions and compare them in your own scene.
 
@@ -18,11 +18,11 @@ The free edition processes one model at a time. Open the downloaded HTML in curr
 
 ### Studio batch edition
 
-**₹7,999 in India or US$99 internationally, once per studio** for the offline Studio 1.x app. Select up to 30 GLBs (300 MiB total), adjust individual maps, then export a ZIP of models and a combined CSV. Useful for reviewing a product catalog or a project full of props before handoff.
+**[Get TexTally Studio 1.3](https://vaytrixa.github.io/textally/studio/)** · ₹7,999 in India or US$99 internationally by quote. One payment per studio for Studio 1.x. VAYTRIXA emails the ZIP within one business day after payment verification.
 
-[Download the 18-second Studio walkthrough (WebM)](https://github.com/vaytrixa/textally/releases/download/v1.0.0/TexTally-Studio-demo.webm) to see two models go from a combined estimate of 42 MiB to 18 MiB and export together.
+Folder export processes GLBs sequentially with no fixed file count. Review textures, cancel a running batch and keep completed files. Available memory and disk space still apply. Each model must be smaller than 4 GiB. ZIP export supports up to 300 MiB of inputs and 350 MiB of model outputs.
 
-[Request a Studio quote online](https://textally.vaytrixa.in/#order) or [request pricing by email](mailto:vaytrixa@gmail.com?subject=TexTally%20Studio%20quote) at **vaytrixa@gmail.com** with the subject **TexTally Studio** and your country. We'll confirm availability and billing details before purchase. Please keep client assets and payment details out of email and public issues.
+[See the 45-model example](https://vaytrixa.github.io/textally/studio/#workflow) · [Contact VAYTRIXA](mailto:vaytrixa@gmail.com?subject=Studio%201.3)
 
 ### What the numbers mean
 
@@ -39,8 +39,3 @@ The browser re-encodes selected resized maps. Review fine text, color profiles, 
 ### Release checks
 
 Chrome desktop tests cover local file processing, sample and malformed inputs, selective resizing, CSV export and narrow layouts. Sample exports passed the Khronos glTF Validator with unchanged non-image buffer views. The sample was generated with Three.js. See [Three.js license](THREE-LICENSE.txt).
-
-
-
-
-
