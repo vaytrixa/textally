@@ -1,26 +1,12 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TexTally Studio 1.3 | Batch GLB texture resizer for Chrome and Edge</title>
-<meta name="description" content="Resize embedded PNG and JPEG maps across a GLB catalog. Inspect detail, export one file at a time to a local folder and save a combined CSV.">
-<link rel="canonical" href="https://vaytrixa.github.io/textally/studio/">
-<meta property="og:image" content="https://vaytrixa.github.io/textally/studio/catalog.png">
-<style>
-*{box-sizing:border-box}body{margin:0;background:#f7f6f2;color:#21201d;font:17px/1.55 Arial,sans-serif}header,main,footer{width:min(92%,1130px);margin:auto}header,footer,.actions{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header,footer{padding:24px 0;border-bottom:1px solid #cecac2}header b{font-size:23px;letter-spacing:-1px}header b:before{content:"";display:inline-block;background:#f54c09;width:6px;height:20px;box-shadow:9px 0 #f54c09,18px 0 #f54c09;margin-right:26px}a{color:inherit;text-underline-offset:4px}.hero,article{display:grid;grid-template-columns:1.35fr 1fr;gap:6%;padding:65px 0;align-items:center}h1,h2,p{margin:0}h1,h2{line-height:1.02;letter-spacing:-.065em;font-size:clamp(44px,6vw,80px)}h2{font-size:clamp(32px,4vw,48px)}em{color:#d33d06;font-style:normal}p{margin:20px 0;color:#534f48}.tag{display:block;color:#a33508;font:700 13px/1.5 monospace;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px}.card{background:#24231f;padding:clamp(20px,3vw,38px);border-radius:20px;color:white}.card p,.card small{color:#dedbd5}.card h2{font-size:48px}.buy{display:block;text-align:center;background:#ff7745;color:#211a17;font-weight:bold;padding:15px;border-radius:9px;text-decoration:none;margin:18px 0}.buy:hover{background:#ff956b}figure{margin:0}img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid #d3cec4}figcaption,small{display:block;font-size:14px;color:#56524c;margin-top:12px}article{grid-template-columns:1fr 1fr;border-bottom:1px solid #cecac2;align-items:start}li{margin-bottom:16px}ol{padding-left:22px}footer{font-size:14px}@media(max-width:760px){.hero,article{grid-template-columns:1fr;gap:24px;padding:34px 0}header{font-size:14px}.card{border-radius:14px}}
-</style></head><body>
-<header><b>TexTally</b><a href="../index.html">Try one GLB free ↗</a></header>
-<main><section class="hero"><div><span class="tag">Studio 1.3 · Offline GLB tools</span><h1>Resize textures<br>across a <em>catalog.</em></h1>
-<p>Compare fine detail before resizing. Keep selected maps at full resolution, then export the entire batch to a new folder with one CSV report. Your models stay on your computer.</p>
-<a href="#workflow">See the 45-model example ↓</a></div>
-<section class="card" id="order"><span class="tag" style="color:#ff9c73">India · One payment per studio</span><h2>₹7,999</h2>
-<p>Studio 1.x licence including version 1.3 for desktop Chrome and Edge.</p>
-<a class="buy" href="https://rzp.io/rzp/textally-studio">Buy Studio for ₹7,999 via Razorpay</a>
-<small>VAYTRIXA emails the ZIP within one business day after payment verification. Delivery is manual. Keep your payment ID for support.</small>
-<p><a href="mailto:vaytrixa@gmail.com?subject=TexTally%20Studio%201.3%20international%20quote">International quote · US$99</a></p></section></section>
-<figure id="workflow"><a href="catalog.png"><img width="1280" height="890" src="catalog.png" alt="Studio 1.3 reviewing 135 embedded images across 45 copies of the knot sample"></a>
-<figcaption>Our test used 45 copies of the same knot sample. A 1,024 px cap reduced the summed RGBA8 estimate from 1,260 to 540 MiB. These figures assume full mipmaps and count each image separately. Actual GPU use varies with sharing and renderer settings.</figcaption></figure>
-<section style="margin-top:32px;padding:24px;background:#fff;border:1px solid #d3cec4;border-radius:16px"><span class="tag">Inside the sample report</span><h2>Which maps are worth resizing?</h2>
-<p>Sort the CSV by <b>Saved bytes</b>, largest first. In each sample model, only the 2,048 px map changes. Reducing it to 1,024 px saves an estimated 16 MiB. The two smaller maps stay untouched.</p>
-<div class="actions"><a href="knot-45.csv" download>Download the sample CSV · 135 rows ↓</a><a href="#order">View Studio pricing ↑</a></div></section>
-<article><div><span class="tag">Workflow</span><h2>From review to handoff</h2><ol><li>Open the GLBs and choose a maximum texture edge. Start at 1,024 px.</li><li>Inspect labels, alpha edges and normal maps. Uncheck any image that loses too much detail.</li><li>Select <b>Export to folder</b>. Studio writes one model at a time. Cancel keeps completed files. Check the results in your target renderer.</li></ol></div>
-<div><span class="tag">Before buying</span><h2>Check your files</h2><p>Use self-contained GLB 2.0 files with embedded PNG or JPEG textures. Each file must be under 4 GiB, with up to 128 images and 32 MiB of JSON. KTX2, WebP, Meshopt and external resources are unsupported.</p><p>Folder export has no fixed batch count. Memory and disk space still matter. ZIP export is for smaller jobs up to 300 MiB input and 350 MiB model output.</p><div class="actions"><a href="../index.html">Test a model free</a><a href="#order">Get Studio ↑</a></div></div></article></main>
-<footer>VAYTRIXA · TexTally Studio 1.3<a href="mailto:vaytrixa@gmail.com">vaytrixa@gmail.com</a></footer></body></html>
+<html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>TexTally Studio | Batch GLB texture optimization</title>
+<meta name="description" content="Estimate GLB texture memory, compare resolutions and resize embedded PNG and JPEG maps. Try a model free or request Studio access for batch processing."/>
+<link rel="canonical" href="https://vaytrixa.github.io/textally/studio/"/>
+<meta property="og:image" content="https://vaytrixa.github.io/textally/studio/catalog.png"/>
+<meta name="theme-color" content="#f8f7f3"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cpath stroke='%23fb5019' stroke-width='6' d='M4 32L14 4M13 32L23 4M22 32L32 4'/%3E%3C/svg%3E"/>
+  <script type="module" crossorigin src="./assets/index-DS3KgETO.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-zc-b_i66.css">
+</head><body style="margin:0"><div id="root"></div></body></html>
