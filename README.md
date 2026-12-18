@@ -18,7 +18,7 @@ The free edition processes one model at a time. Open the downloaded HTML in curr
 
 ### Studio batch edition
 
-**[Get TexTally Studio 1.3](https://vaytrixa.github.io/textally/studio/)** · ₹7,999 in India or US$99 internationally by quote. One payment per studio for Studio 1.x. VAYTRIXA emails the ZIP within one business day after payment verification.
+**[Get TexTally Studio 1.3](https://vaytrixa.github.io/textally/studio/)** · [Buy in India for ₹7,999 via Razorpay](https://rzp.io/rzp/textally-studio) or [request a US$99 international quote](mailto:vaytrixa@gmail.com?subject=TexTally%20Studio%201.3%20quote). One payment per studio for Studio 1.x. VAYTRIXA emails the ZIP within one business day after payment verification.
 
 Folder export processes GLBs sequentially with no fixed file count. Review textures, cancel a running batch and keep completed files. Available memory and disk space still apply. Each model must be smaller than 4 GiB. ZIP export supports up to 300 MiB of inputs and 350 MiB of model outputs.
 
