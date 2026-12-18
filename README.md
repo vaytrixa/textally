@@ -22,7 +22,7 @@ The free edition processes one model at a time. Open the downloaded HTML in curr
 
 Folder export processes GLBs sequentially with no fixed file count. Review textures, cancel a running batch and keep completed files. Available memory and disk space still apply. Each model must be smaller than 4 GiB. ZIP export supports up to 300 MiB of inputs and 350 MiB of model outputs.
 
-[See the 45-model example](https://vaytrixa.github.io/textally/studio/#workflow) · [Contact VAYTRIXA](mailto:vaytrixa@gmail.com?subject=Studio%201.3)
+[See the 45-model example](https://vaytrixa.github.io/textally/studio/example/) · [Contact VAYTRIXA](mailto:vaytrixa@gmail.com?subject=Studio%201.3)
 
 ### What the numbers mean
 
