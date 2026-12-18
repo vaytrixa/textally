@@ -18,6 +18,8 @@ The free edition processes one model at a time. Open the downloaded HTML in curr
 
 **US$99 one-time introductory price per studio** for the offline Studio 1.x app. Select up to 30 GLBs (300 MiB total), adjust individual maps, then export a ZIP of models and a combined CSV. Useful for reviewing a product catalog or a project full of props before handoff.
 
+[Download the 18-second Studio walkthrough (WebM)](https://github.com/vaytrixa/textally/releases/download/v1.0.0/TexTally-Studio-demo.webm) to see two models go from a combined estimate of 42 MiB to 18 MiB and export together.
+
 To request a quote, email **vaytrixa@gmail.com** with the subject **TexTally Studio** and your studio name. We'll confirm availability and billing details before purchase. Please keep client assets and payment details out of email and public issues.
 
 ### What the numbers mean
@@ -35,3 +37,4 @@ The browser re-encodes selected resized maps. Review fine text, color profiles, 
 ### Release checks
 
 Chrome desktop tests cover local file processing, sample and malformed inputs, selective resizing, CSV export and narrow layouts. Sample exports passed the Khronos glTF Validator with unchanged non-image buffer views. The sample was generated with Three.js. See [Three.js license](THREE-LICENSE.txt).
+
